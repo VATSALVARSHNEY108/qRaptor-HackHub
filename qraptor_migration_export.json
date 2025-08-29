@@ -1,0 +1,67 @@
+//Vatsal Varshney
+{
+  "database_schema": {
+    "participant": {
+      "fields": [
+        "id",
+        "name",
+        "email",
+        "role",
+        "experience_level",
+        "skills",
+        "interests",
+        "preferred_team_size",
+        "availability",
+        "github_url",
+        "linkedin_url",
+        "team_id"
+      ],
+      "types": [
+        "INTEGER PRIMARY KEY",
+        "STRING(100)",
+        "STRING(120) UNIQUE",
+        "STRING(50)",
+        "STRING(20)",
+        "JSON",
+        "JSON",
+        "INTEGER",
+        "STRING(50)",
+        "STRING(200)",
+        "STRING(200)",
+        "INTEGER"
+      ]
+    },
+    "team": {
+      "fields": [
+        "id",
+        "name",
+        "description",
+        "project_idea",
+        "tech_stack",
+        "balance_score"
+      ],
+      "types": [
+        "INTEGER PRIMARY KEY",
+        "STRING(100)",
+        "TEXT",
+        "TEXT",
+        "JSON",
+        "FLOAT"
+      ]
+    }
+  },
+  "api_endpoints": [
+    "/api/register-participant",
+    "/api/suggest-teams",
+    "/api/generate-projects",
+    "/api/ai-chat",
+    "/api/team-stats"
+  ],
+  "ai_features": [
+    "participant_registration",
+    "team_matching",
+    "project_ideas",
+    "ai_assistant",
+    "analytics"
+  ]
+}
